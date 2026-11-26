@@ -44,6 +44,10 @@ System stabilization across four layers:
 - Symbolic,
 - Informational.
 
+### Foundational Achievement — Rhythm and Steadiness
+
+[Asceticism Clears the Vessel; Rhythm Fills It](achievements/2026-09-26_asceticism_clears_vessel_rhythm_fills_it.md) records the 26 September 2026 recognition that ascetic restraint and daily rhythm have different functions: restraint removes selected drains; sustainable order is identified as a foundation for steadiness and available capacity. This is recorded as a personal methodological achievement and working hypothesis, not as a validated clinical mechanism.
+
 ---
 
 ## Evidence and Measurement Safeguards
@@ -68,9 +72,11 @@ Self-reported numerical KPIs require an explicit measurement procedure before th
 | ENGINEERING_SPEC_V3_1.md | Core engineering specification |
 | ACADEMIC_EN.md | Academic and theoretical framework |
 | ARCHITECTURE_EN.md | System architecture and operational model |
+| achievements/2026-09-26_asceticism_clears_vessel_rhythm_fills_it.md | Separate foundational achievement: asceticism as removal of drains; rhythm as support for steadiness |
 | reports/june_artifact_registry_2026.md | June 2026 artifact registry |
 | reports/2026-08-30_epistemic_maturity_correction.md | Correction of June 2026 epistemic maturity/status classification |
 | reports/august_2026_artifact_registry.md | August 2026 audit-transition artifact registry |
+| reports/2026-09-26_prospective_control_external_anchors.md | September 2026 report on prospective control and external anchors |
 | LICENSE | Legal usage framework |
 
 ---
